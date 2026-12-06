@@ -1,0 +1,7 @@
+,NMI,ARI,purity,conductance_mean,conductance_weighted,n_groups,largest_group_share
+Official subjects (40),1,1,1,0.564,0.346,40,0.161
+Random partition (same sizes),0.002,0,0.161,0.975,0.924,40,0.161
+k-means++ (mean of 3 seeds),0.373,0.252,0.422,0.268,0.108,40,0.428
+GMM (hard labels),0.374,0.301,0.479,0.309,0.314,40,0.156
+Leiden (resolution 0.1),0.24,0.096,0.307,0.049,0.039,108,0.714
+Leiden (resolution 1.0),0.399,0.246,0.506,0.102,0.204,133,0.097

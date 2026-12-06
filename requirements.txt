@@ -1,0 +1,10 @@
+# Core packages used by main_walkthrough.ipynb
+numpy>=1.24
+scipy>=1.11
+pandas>=2.0
+scikit-learn>=1.3
+networkx>=3.0
+matplotlib>=3.7
+
+# To open and run the notebook (includes ipykernel and nbconvert)
+jupyterlab>=4.0

@@ -1,0 +1,9 @@
+,Raw citations,PageRank,HITS authority,Velocity (cites/year),Method A,Method B,Method C,Method C-PR
+Adam (2014),1,5,2,2,18,5,9,19
+VGGNet (2014),3,6,3,3,46,6,6,7
+GoogLeNet (2014),5,15,5,8,62,14,18,14
+Bahdanau attention (2014),6,26,13,9,82,25,39,26
+ResNet (2015),2,13,1,1,18,12,2,18
+Batch Normalization (2015),4,22,4,5,42,21,5,8
+Transformer (2017),11,159,15,4,18,133,4,80
+BERT (2018),17,236,45,6,18,187,1,110

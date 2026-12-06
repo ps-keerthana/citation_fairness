@@ -1,0 +1,16 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+executed.ipynb
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# LaTeX build files (report/project_report.pdf is kept)
+report/*.aux
+report/*.log
+report/*.out

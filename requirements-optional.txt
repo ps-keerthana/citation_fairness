@@ -1,0 +1,4 @@
+# Only needed for the optional Leiden baseline in section 8 of the notebook.
+# If these are missing, that part is skipped automatically.
+python-igraph
+leidenalg

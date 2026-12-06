@@ -1,0 +1,10 @@
+method,newest cohort,recent cohorts
+Raw citations,0.39,0.4
+PageRank,0.344,0.338
+HITS authority,0.408,0.403
+Velocity (cites/year),0.39,0.424
+Method A,0.39,0.451
+Method B,0.344,0.386
+Method C,0.392,0.396
+Method C-PR,0.351,0.349
+Learned ranker (extension),0.483,0.54
