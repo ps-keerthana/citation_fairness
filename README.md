@@ -18,7 +18,9 @@ This project asks three questions:
 
 ### The project at a glance
 
-![Project at a glance: the problem, what we did, and what we found](assets/architecture.png)
+<p align="center">
+  <img src="assets/architecture.png" width="800">
+</p>
 
 ## Main findings
 
@@ -108,34 +110,45 @@ We ignore citation direction. The embedding uses the top 40 non-trivial eigenvec
 ## Experiments and results
 
 ### 1. The bias is real, and it sits at the newest papers
-![Citations by year](assets/fig02_citations_by_year.png)
+<p align="center">
+  <img src="assets/fig02_citations_by_year.png" width="800">
+</p>
 
 The left plot shows average citations by publication year. Papers from 2008-2012 average about 7. The average drops to 5.2 for 2018, 1.6 for 2019 and 0.3 for 2020. The peak around 2014 comes from the deep-learning boom. So the bias is not a smooth slope; it is concentrated in the last few years. For papers up to 2016 only, ρ is about -0.04, against -0.354 over all papers.
 
 ### 2. Where the top 1% comes from
-![Top 1% by method](assets/fig06_top1pct_by_method.png)
+<p align="center">
+  <img src="assets/fig06_top1pct_by_method.png" width="800">
+</p>
 
 Grey bars are each period's share of all papers (the fair share). Coloured bars are its share of the top 1%. Under PageRank, 2016-20 papers (69% of the data) make up only 8.8% of the top 1%, while papers from 2010 or earlier take 44.8% (raw counts: 7.0%). Method B also has an old-heavy top 1% (39.4% from 2010 or earlier) despite its ρ near 0. Method C goes the other way and over-represents recent papers.
 
 ### 3. Can each ranking predict the future?
-![Temporal prediction](assets/fig08_temporal_prediction.png)
+<p align="center">
+  <img src="assets/fig08_temporal_prediction.png" width="800">
+</p>
 
 Each dot is a method and the bar is its 95% bootstrap interval; the dashed line is raw counts. In the bottom row (the last three publication years), Method A and velocity sit to the right of the dashed line, while PageRank, Method B and Method C-PR sit clearly to the left. In the top row (a single publication year), Methods A and velocity coincide with raw counts, because dividing every paper of one year by the same number does not change their order.
 
 The learned ranker has the highest Spearman (0.529 for the newest cohort and 0.582 for recent cohorts at cutoff 2016), but its recall at the very top is not better: at cutoff 2016, Recall@100 on recent cohorts is 0.22, against 0.43 for raw counts.
 
 ### 4. Age-neutral is not the same as accurate
-![Fairness vs accuracy](assets/fig09_fairness_accuracy_tradeoff.png)
-
+<p align="center">
+  <img src="assets/fig09_fairness_accuracy_tradeoff.png" width="800">
+</p>
 Each dot is a ranking, averaged over cutoffs 2014 and 2016. The x-axis is its age bias at the cutoff and the y-axis is how well it predicts the newest papers. Grey dots are other τ and λ settings. The best predictor (the learned ranker) has a clearly positive ρ vs year (about +0.37), and the methods closest to 0 (Methods A and B) do not beat raw counts on the newest papers. Reducing age bias and predicting well are different goals.
 
 ### 5. Famous papers as a second check
-![Landmark ranks](assets/fig10_landmark_ranks.png)
+<p align="center">
+  <img src="assets/fig10_landmark_ranks.png" width="800">
+</p>
 
 We located eight well-known papers (Adam, VGGNet, GoogLeNet, Bahdanau attention, ResNet, Batch Normalization, Transformer, BERT) in the data through OGB's MAG id mapping, and the notebook checks that expected citation links exist, for example BERT citing the Transformer. We do not use them for tuning. Raw counts put all eight in the top 20. PageRank pushes the Transformer to rank 159 and BERT to rank 236. Method C with λ = 1 keeps all eight in the top 40 (Adam is 9th). Method A puts them between ranks 18 and 82. A strong discount hurts: with λ = 4, Adam falls from rank 1 to rank 3,312, because the late citations a classic paper collects are erased.
 
 ### 6. Citations, text, or both?
-![Graph vs text](assets/fig15_graph_vs_text.png)
+<p align="center">
+  <img src="assets/fig15_graph_vs_text.png" width="1000">
+</p>
 
 Left: NMI against the official subjects (higher is better). Middle: conductance, the share of a group's links that leave the group (lower is tighter). Right: NMI as the weight on citations goes from 0 (text only) to 1 (citations only).
 
