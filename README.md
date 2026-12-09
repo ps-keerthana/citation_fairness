@@ -230,17 +230,6 @@ jupyter nbconvert --to notebook --execute main_walkthrough.ipynb --output execut
 - Every run **deletes and rewrites** `results/figures/*.png` and `results/tables/*.csv`. The images in `assets/` are copies, so this README keeps working.
 - A re-run reproduces the saved tables exactly, apart from the wall-clock `seconds` column in `pagerank_damping_sweep.csv`.
 
-## References
-
-- Brin, S. and Page, L. (1998). The anatomy of a large-scale hypertextual web search engine. (PageRank)
-- Kleinberg, J. (1999). Authoritative sources in a hyperlinked environment. *JACM*. (HITS)
-- Walker, D. et al. (2007). Ranking scientific publications using a model of network traffic. (CiteRank, random jumps towards recent papers; Method B is in the same spirit)
-- Radicchi, F. et al. (2008). Universality of citation distributions. *PNAS*. (rescaling citations by publication year; Method A is in the same spirit)
-- Ng, A., Jordan, M. and Weiss, Y. (2001). On spectral clustering: analysis and an algorithm.
-- von Luxburg, U. (2007). A tutorial on spectral clustering. *Statistics and Computing*.
-- Leskovec, J. et al. (2009). Community structure in large networks: natural cluster sizes and the absence of large well-defined clusters. *Internet Mathematics*. (conductance)
-- Hu, W. et al. (2020). Open Graph Benchmark: datasets for machine learning on graphs. *NeurIPS*.
-- Wang, K. et al. (2020). Microsoft Academic Graph: when experts are not enough. *Quantitative Science Studies*.
 
 ## License
 
